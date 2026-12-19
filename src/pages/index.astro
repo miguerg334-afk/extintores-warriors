@@ -14,17 +14,25 @@ import BaseLayout from '../layouts/BaseLayout.astro';
         <a href="#servicios">Servicios</a>
         <a href="#nosotros">Nosotros</a>
         <a href="#contacto">Contacto</a>
+        <a href="https://wa.me/573214867757?text=Hola,%20quiero%20más%20información%20sobre%20sus%20servicios" target="_blank" rel="noreferrer" class="btn btn-primary btn-sm mobile-cta">
+          Cotizar
+        </a>
       </nav>
-      <a href="https://wa.me/573213846292?text=Hola,%20quiero%20más%20información%20sobre%20sus%20servicios" target="_blank" rel="noreferrer" class="btn btn-primary btn-sm nav-cta">
+      <a href="https://wa.me/573214867757?text=Hola,%20quiero%20más%20información%20sobre%20sus%20servicios" target="_blank" rel="noreferrer" class="btn btn-primary btn-sm nav-cta">
         Cotizar
       </a>
+      <button class="menu-toggle" aria-label="Abrir menú">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
     </div>
     <div class="stripe-bar"></div>
   </header>
 
   <!-- HERO -->
   <section class="hero">
-    <img src="/assets/hero-safety.jpg" alt="Extintor y conos de seguridad" class="hero-bg" />
+    <img src="/assets/newhero.webp" alt="Extintores y equipo de seguridad" class="hero-bg" />
     <div class="hero-overlay"></div>
     <div class="container hero-content">
       <div class="badge">
@@ -58,160 +66,100 @@ import BaseLayout from '../layouts/BaseLayout.astro';
         <div class="eyebrow">01 — Catálogo</div>
         <h2 class="section-title">Equipamiento que <span class="text-fire">salva vidas</span>.</h2>
       </div>
-      <p class="section-desc">Ofrecemos los elementos mínimos exigidos por el Artículo 30 de la Ley 769 de 2002 en Colombia. Productos certificados y entregas en toda la ciudad.</p>
+      <p class="section-desc">Ofrecemos productos certificados y servicios de recarga inmediata para cumplir con la normativa vigente.</p>
     </div>
 
     <div class="products-grid">
       <!-- Producto 1 -->
       <article class="product-card">
-        <span class="tag">Certificado</span>
-        <span class="num">01</span>
-        <div class="product-img"><img src="/assets/ext.webp" alt="Extintores" loading="lazy" /></div>
+        <div class="product-img"><img src="/assets/ext5lb.webp" alt="Recarga Extintor 5 Libras" loading="lazy" /></div>
         <div class="product-body">
-          <h3>Extintores PQS y CO₂</h3>
-          <p>PQS, CO₂ y agua. 1kg hasta 20kg. Certificados NTC.</p>
-          <p class="product-price">$85.000 COP</p>
-          <button class="btn-comprar link-arrow"
-                  data-id="1"
-                  data-nombre="Extintor PQS Multipropósito 10Lbs"
-                  data-precio="85000"
-                  data-img="/assets/ext.webp"
-                  data-desc="Extintor multipropósito de polvo químico seco (PQS) de 10 lbs. Incluye soporte de pared, manómetro de presión vigente y certificado de carga exigido por la norma de tránsito.">
-            Ver detalle →
-          </button>
+          <h3>Recarga Extintor 5 Libras</h3>
+          <p>Recarga certificada con agente PQS y etiqueta de vigencia.</p>
+          <div class="product-footer">
+            <span class="product-price">$18.000 COP</span>
+            <a href="https://wa.me/573214867757?text=Hola%20Extintores%20Warriors,%20quiero%20solicitar%20la%20Recarga%20de%20Extintor%20de%205%20Libras" target="_blank" rel="noreferrer" class="link-wa">Solicitar por WhatsApp →</a>
+          </div>
         </div>
       </article>
 
       <!-- Producto 2 -->
       <article class="product-card">
-        <span class="tag">Completo</span>
-        <span class="num">02</span>
-        <div class="product-img"><img src="/assets/kit.webp" alt="Kits de Carretera" loading="lazy" /></div>
+        <div class="product-img"><img src="/assets/ext10.webp" alt="Recarga Extintor 10 Libras" loading="lazy" /></div>
         <div class="product-body">
-          <h3>Kits de Carretera</h3>
-          <p>Todo lo exigido por norma para tu vehículo.</p>
-          <p class="product-price">$95.000 COP</p>
-          <button class="btn-comprar link-arrow"
-                  data-id="2"
-                  data-nombre="Kit de Carretera Reglamentario Ley 769"
-                  data-precio="95000"
-                  data-img="/assets/kit.webp"
-                  data-desc="Incluye 2 señales reflectivas, gato hidráulico, cruceta, extintor de 5lbs, botiquín de primeros auxilios reglamentario, linterna y tacos de bloqueo.">
-            Ver detalle →
-          </button>
+          <h3>Recarga Extintor 10 Libras</h3>
+          <p>Recarga multipropósito PQS calibrada y lista para inspección.</p>
+          <div class="product-footer">
+            <span class="product-price">$22.000 COP</span>
+            <a href="https://wa.me/573214867757?text=Hola%20Extintores%20Warriors%2C%20quiero%20solicitar%20Recarga%20Extintor%2010%20Libras%20(%2422.000%20COP)" target="_blank" rel="noreferrer" class="link-wa">Solicitar por WhatsApp →</a>
+          </div>
         </div>
       </article>
 
       <!-- Producto 3 -->
       <article class="product-card">
-        <span class="tag">Vigente</span>
-        <span class="num">03</span>
-        <div class="product-img"><img src="/assets/boti.jpeg" alt="Botiquines" loading="lazy" /></div>
+        <div class="product-img"><img src="/assets/ext20lb.webp" alt="Recarga Extintor 20 y 30 Libras" loading="lazy" /></div>
         <div class="product-body">
-          <h3>Botiquín Empresarial / Auto</h3>
-          <p>Primeros auxilios para hogar, oficina y auto.</p>
-          <p class="product-price">$45.000 COP</p>
-          <button class="btn-comprar link-arrow"
-                  data-id="3"
-                  data-nombre="Botiquín de Primeros Auxilios Tipo A"
-                  data-precio="45000"
-                  data-img="/assets/boti.jpeg"
-                  data-desc="Equipado con gasas estériles, vendas, alcohol, solución salina, tijeras de traumatología, guantes de látex y manual de primeros auxilios. Conforme a norma SST.">
-            Ver detalle →
-          </button>
+          <h3>Recarga Extintor 20 y 30 Libras</h3>
+          <p>Recarga de alta capacidad para comercio, bodegas e industria.</p>
+          <div class="product-footer">
+            <span class="product-price">$32.000 COP</span>
+            <a href="https://wa.me/573214867757?text=Hola%20Extintores%20Warriors,%20quiero%20solicitar%20la%20Recarga%20de%20Extintor%20de%2020/30%20Libras" target="_blank" rel="noreferrer" class="link-wa">Solicitar por WhatsApp →</a>
+          </div>
         </div>
       </article>
 
       <!-- Producto 4 -->
       <article class="product-card">
-        <span class="tag">Reflectivo</span>
-        <span class="num">04</span>
-        <div class="product-img"><img src="/assets/con.jpeg" alt="Conos de Seguridad" loading="lazy" /></div>
+        <div class="product-img"><img src="/assets/botiquin.webp" alt="Botiquín Primeros Auxilios" loading="lazy" /></div>
         <div class="product-body">
-          <h3>Conos de Seguridad</h3>
-          <p>Reflectivos de 30, 50 y 70cm. Alta visibilidad.</p>
-          <p class="product-price">$35.000 COP</p>
-          <button class="btn-comprar link-arrow"
-                  data-id="4"
-                  data-nombre="Cono de Seguridad Vial Reflectivo 50cm"
-                  data-precio="35000"
-                  data-img="/assets/con.jpeg"
-                  data-desc="Fabricado en PVC flexible resistente a impactos. Cinta reflectiva de alta intensidad de 10cm. Base pesada para mayor estabilidad ante el viento.">
-            Ver detalle →
-          </button>
+          <h3>Botiquín Primeros Auxilios</h3>
+          <p>Dotación reglamentaria para vehículo, hogar u oficina.</p>
+          <div class="product-footer">
+            <span class="product-price">$37.000 COP</span>
+            <a href="https://wa.me/573214867757?text=Hola%20Extintores%20Warriors,%20quiero%20solicitar%20el%20Botiquín%20de%20Primeros%20Auxilios" target="_blank" rel="noreferrer" class="link-wa">Solicitar por WhatsApp →</a>
+          </div>
         </div>
       </article>
-    </div>
-  </section>
 
-  <!-- SECCIÓN DETALLE Y COTIZACIÓN RÁPIDA POR WHATSAPP -->
-  <section id="detalle-producto" class="section container" style="display: none;">
-    <button id="btn-volver" class="btn-secundario">← Volver al catálogo</button>
-
-    <div class="checkout-grid">
-      <!-- Columna Izquierda: Imagen y Ficha del Producto -->
-      <div class="product-detail-card">
-        <span class="eyebrow">Producto Seleccionado</span>
-        <h2 id="det-nombre">Nombre del Producto</h2>
-        <div class="det-img-wrapper">
-          <img id="det-img" src="" alt="Imagen del producto" />
+      <!-- Producto 5 -->
+      <article class="product-card">
+        <div class="product-img"><img src="/assets/kit.webp" alt="Kit de Carretera Reglamentario" loading="lazy" /></div>
+        <div class="product-body">
+          <h3>Kit de Carretera Reglamentario</h3>
+          <p>Equipo completo exigido por la Ley 769 de tránsito.</p>
+          <div class="product-footer">
+            <span class="product-price">$120.000 COP</span>
+            <a href="https://wa.me/573214867757?text=Hola%20Extintores%20Warriors,%20quiero%20solicitar%20el%20Kit%20de%20Carretera%20Reglamentario" target="_blank" rel="noreferrer" class="link-wa">Solicitar por WhatsApp →</a>
+          </div>
         </div>
-        <p class="det-descripcion" id="det-desc">Descripción detallada...</p>
+      </article>
 
-        <div class="specs-box">
-          <h4>Garantía y Certificación</h4>
-          <ul>
-            <li>✓ Cumple normativa Ley 769 de 2002</li>
-            <li>✓ Envío y entregas locales inmediatas</li>
-            <li>✓ Recordatorio automático de recarga anual</li>
-          </ul>
+      <!-- Producto 6 -->
+      <article class="product-card">
+        <div class="product-img"><img src="/assets/senalizacion.webp" alt="Señalización Vial e Industrial" loading="lazy" /></div>
+        <div class="product-body">
+          <h3>Señalización Vial e Industrial</h3>
+          <p>Avisos reglamentarios de seguridad, evacuación y prevención por unidad.</p>
+          <div class="product-footer">
+            <span class="product-price">$7.000 COP (c/u)</span>
+            <a href="https://wa.me/573214867757?text=Hola%20Extintores%20Warriors,%20quiero%20solicitar%20Señalización%20Vial%20e%20Industrial" target="_blank" rel="noreferrer" class="link-wa">Solicitar por WhatsApp →</a>
+          </div>
         </div>
-      </div>
+      </article>
 
-      <!-- Columna Derecha: Resumen de Precio y Envío directo a WhatsApp -->
-      <div class="checkout-form-card">
-        <div class="price-header">
-          <span class="price-label">Precio Unitario:</span>
-          <h3 id="det-precio">$0 COP</h3>
+      <!-- Producto 7 -->
+      <article class="product-card">
+        <div class="product-img"><img src="/assets/camilla.webp" alt="Camilla de Emergencia" loading="lazy" /></div>
+        <div class="product-body">
+          <h3>Camilla de Emergencia</h3>
+          <p>Camilla rígida reglamentaria con inmovilizadores para brigadas y empresas.</p>
+          <div class="product-footer">
+            <span class="product-price">$220.000 COP</span>
+            <a href="https://wa.me/573214867757?text=Hola%20Extintores%20Warriors,%20quiero%20solicitar%20la%20Camilla%20de%20Emergencia" target="_blank" rel="noreferrer" class="link-wa">Solicitar por WhatsApp →</a>
+          </div>
         </div>
-
-        <form id="form-checkout">
-          <input type="hidden" id="id_producto" name="id_producto" />
-          <input type="hidden" id="precio_unitario_val" name="precio_unitario" />
-
-          <h4 class="form-title">1. Datos de Contacto</h4>
-          <div class="form-group">
-            <label>Nombre Completo / Empresa</label>
-            <input type="text" name="nombre" id="cliente-nombre" placeholder="Ej: Juan Pérez o Empresa SAS" required />
-          </div>
-
-          <div class="form-row">
-            <div class="form-group">
-              <label>Cantidad</label>
-              <input type="number" id="cant-input" name="cantidad" value="1" min="1" required />
-            </div>
-            <div class="form-group">
-              <label>Modalidad</label>
-              <select name="modalidad" id="select-modalidad" required>
-                <option value="Entrega a Domicilio">Entrega a Domicilio</option>
-                <option value="Recoger en Punto Físico">Recoger en Punto Físico</option>
-              </select>
-            </div>
-          </div>
-
-          <div class="form-group">
-            <label>Dirección o Punto Preferido</label>
-            <input type="text" name="direccion" id="cliente-direccion" placeholder="Dirección de entrega o sede" required />
-          </div>
-
-          <div class="total-box">
-            <span>Total Estimado:</span>
-            <strong id="total-pagar">$0 COP</strong>
-          </div>
-
-          <button type="submit" class="btn-confirmar-pago">Pedir por WhatsApp →</button>
-        </form>
-      </div>
+      </article>
     </div>
   </section>
 
@@ -220,25 +168,28 @@ import BaseLayout from '../layouts/BaseLayout.astro';
     <div class="services-bg"></div>
     <div class="container services-grid">
       <div>
-        <div class="eyebrow">02 — Servicio Estrella</div>
-        <h2 class="section-title">RECARGA<br />DE <span class="text-fire">EXTINTORES</span></h2>
+        <div class="eyebrow">02 — MANTENIMIENTO Y CUMPLIMIENTO</div>
+        <h2 class="section-title">EXTINTORES SIEMPRE <span class="text-fire">VIGENTES</span></h2>
         <p class="section-desc" style="margin-top:1.5rem;">
-          Recargamos tu extintor con equipos calibrados y agente certificado. Servicio con recogida y entrega. Etiqueta con fecha de próxima recarga y aviso anual incluido.
+          Preparamos tus equipos para inspecciones de Bomberos, tránsito y seguridad industrial. Recargamos, calibramos y registramos tu fecha de vencimiento para avisarte antes de que expire.
         </p>
         <ul class="feature-list">
-          <li>Recarga con agente PQS, CO₂ o AFFF certificado</li>
-          <li>Prueba hidrostática cada 5 años según norma</li>
-          <li>Recogida y entrega sin costo en la ciudad</li>
-          <li>Etiqueta y recordatorio automático antes del vencimiento</li>
+          <li>Agente PQS multipropósito certificado de alto poder extintor</li>
+          <li>Inspección de válvula, manómetro, manguera y presurización</li>
+          <li>Etiqueta reglamentaria de control y fecha de próxima recarga</li>
+          <li>Alerta preventiva antes del vencimiento para evitar multas</li>
         </ul>
-        <a href="https://wa.me/573213846292?text=Hola%20Extintores%20Warriors,%20quiero%20solicitar%20una%20recarga%20de%20extintor" target="_blank" rel="noreferrer" class="btn btn-primary">Solicitar recarga →</a>
+        <div class="services-actions">
+          <a href="https://wa.me/573214867757?text=Hola%20Extintores%20Warriors%2C%20quiero%20agendar%20la%20recarga%20de%20mi%20extintor" target="_blank" rel="noreferrer" class="btn btn-primary">AGENDAR RECARGA →</a>
+          <a href="/registro" class="btn btn-outline">REGISTRAR MI EXTINTOR</a>
+        </div>
       </div>
       <div class="services-visual">
         <div class="glow"></div>
         <img src="/assets/extintor.jpg" alt="Recarga de extintor" loading="lazy" />
         <div class="badge-express">
-          <div class="stat-n">24h</div>
-          <div class="stat-l">Entrega express</div>
+          <div class="stat-n">1 AÑO</div>
+          <div class="stat-l">VIGENCIA GARANTIZADA</div>
         </div>
       </div>
     </div>
@@ -251,22 +202,22 @@ import BaseLayout from '../layouts/BaseLayout.astro';
         <div class="icon-box">
           <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
         </div>
-        <h3>Certificado</h3>
-        <p>Todos nuestros productos cumplen normativa vigente y cuentan con certificación oficial.</p>
+        <h3>NORMATIVA AL DÍA</h3>
+        <p>Cumplimiento técnico para vehículos, locales comerciales, bodegas y empresas.</p>
       </div>
       <div class="feature-card">
         <div class="icon-box">
           <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 17h14M5 17a2 2 0 1 1-4 0 2 2 0 0 1 4 0zm14 0a2 2 0 1 1-4 0 2 2 0 0 1 4 0zM3 17V7h11v10M14 10h4l3 3v4h-3"/></svg>
         </div>
-        <h3>Domicilio</h3>
-        <p>Entrega en toda la ciudad. Recogida gratuita para servicios de recarga.</p>
+        <h3>SERVICIO ÁGIL</h3>
+        <p>Atención rápida en punto o programación directa por WhatsApp sin esperas.</p>
       </div>
       <div class="feature-card">
         <div class="icon-box">
           <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></svg>
         </div>
-        <h3>Asesoría</h3>
-        <p>Te ayudamos a elegir el extintor correcto según el tipo de fuego y espacio.</p>
+        <h3>CONTROL ANUAL</h3>
+        <p>Llevamos el historial de tus equipos y te notificamos cuando toque renovar.</p>
       </div>
     </div>
   </section>
@@ -280,17 +231,17 @@ import BaseLayout from '../layouts/BaseLayout.astro';
         Contáctanos ahora y recibe una cotización personalizada. Atención inmediata para tu hogar, vehículo o negocio.
       </p>
       <div class="cta-buttons">
-        <a href="tel:+573213846292" class="btn btn-primary btn-lg">📞 Llamar ahora</a>
-        <a href="https://wa.me/573213846292" target="_blank" rel="noreferrer" class="btn btn-outline btn-lg">WhatsApp</a>
+        <a href="tel:+573214867757" class="btn btn-primary btn-lg">📞 Llamar ahora</a>
+        <a href="https://wa.me/573214867757" target="_blank" rel="noreferrer" class="btn btn-outline btn-lg">WhatsApp</a>
       </div>
       <div class="contact-grid">
         <div>
           <div class="eyebrow">Teléfono</div>
-          <div class="contact-value">+57 3213846292</div>
+          <div class="contact-value">321 486 7757</div>
         </div>
         <div>
           <div class="eyebrow">Correo</div>
-          <div class="contact-value">contacto@extintoreswarriors.com</div>
+          <a href="mailto:extintoreswarrioss@gmail.com" class="contact-value">extintoreswarrioss@gmail.com</a>
         </div>
         <div>
           <div class="eyebrow">Horario</div>
@@ -305,7 +256,10 @@ import BaseLayout from '../layouts/BaseLayout.astro';
   <footer class="site-footer">
     <div class="container footer-inner">
       <img src="/assets/logo-warrior.webp" alt="Extintores Warriors" class="footer-logo" />
-      <div>© <span id="year"></span> Extintores Warriors. Todos los derechos reservados.</div>
+      <div style="text-align: right;">
+        <div>© <span id="year"></span> Extintores Warriors. NIT: 1121824587.</div>
+        <a href="mailto:extintoreswarrioss@gmail.com" style="text-decoration: underline; opacity: 0.8;">extintoreswarrioss@gmail.com</a>
+      </div>
     </div>
   </footer>
 </BaseLayout>
