@@ -1,5 +1,14 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import MorphSlider from '../components/MorphSlider';
+
+const kitItems = [
+  { image: '/assets/kitnegocio.webp', caption: 'Kit Comercial Completo' },
+  { image: '/assets/kitnegocio1.webp', caption: 'Extintor Multipropósito 10 Libras Nuevo' },
+  { image: '/assets/kitnegocio2.webp', caption: 'Soporte Metálico de Colgar' },
+  { image: '/assets/kitnegocio3.webp', caption: 'Botiquín de 18 Productos' },
+  { image: '/assets/kitnegocio4.webp', caption: '8 Señalizaciones Reglamentarias' }
+];
 ---
 
 <BaseLayout>
@@ -11,6 +20,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
       </a>
       <nav class="main-nav">
         <a href="#productos">Productos</a>
+        <a href="#kit-negocio">Kit Negocio</a>
         <a href="#servicios">Servicios</a>
         <a href="#nosotros">Nosotros</a>
         <a href="#contacto">Contacto</a>
@@ -160,6 +170,75 @@ import BaseLayout from '../layouts/BaseLayout.astro';
           </div>
         </div>
       </article>
+
+      <!-- Producto 8 -->
+      <article class="product-card">
+        <div class="product-img"><img src="/assets/senalizacion.webp" alt="Lámpara de Emergencia" loading="lazy" /></div>
+        <div class="product-body">
+          <h3>Lámpara de Emergencia Luz LED para Negocio</h3>
+          <p>Iluminación automática de respaldo para cortes de energía y evacuación.</p>
+          <div class="product-footer">
+            <span class="product-price">$85.000 COP</span>
+            <a href="https://wa.me/573214867757?text=Hola%20Extintores%20Warriors,%20quiero%20solicitar%20la%20Lámpara%20de%20Emergencia%20Luz%20LED" target="_blank" rel="noreferrer" class="link-wa">Solicitar por WhatsApp →</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Producto 9 -->
+      <article class="product-card">
+        <div class="product-img"><img src="/assets/ext10.webp" alt="Detector de Humo" loading="lazy" /></div>
+        <div class="product-body">
+          <h3>Aparato / Detector Antihumo para Incendios</h3>
+          <p>Sensor de alta sensibilidad con alarma sonora para detección temprana.</p>
+          <div class="product-footer">
+            <span class="product-price">$85.000 COP</span>
+            <a href="https://wa.me/573214867757?text=Hola%20Extintores%20Warriors,%20quiero%20solicitar%20el%20Detector%20Antihumo" target="_blank" rel="noreferrer" class="link-wa">Solicitar por WhatsApp →</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- KIT NEGOCIO -->
+  <section id="kit-negocio" class="section container">
+    <div class="section-head">
+      <div>
+        <div class="eyebrow">02 — Solución Integral</div>
+        <h2 class="section-title">Kit para <span class="text-fire">Negocio Comercial</span>.</h2>
+      </div>
+      <p class="section-desc">Todo lo que exige la normativa para tu local en un solo paquete. Cumple con los requisitos de Bomberos y Salud.</p>
+    </div>
+
+    <div class="kit-grid">
+      <div class="kit-slider-container">
+        <MorphSlider 
+          client:load 
+          items={kitItems} 
+          transition="melt"
+          autoplay={true}
+          className="kit-slider"
+          radius={12}
+        />
+      </div>
+      <div class="kit-details">
+        <div class="eyebrow">Combo Reglamentario</div>
+        <h3 class="kit-price-title">Seguridad Completa</h3>
+        <p class="kit-text">
+          Nuestro kit comercial está diseñado para locales, oficinas y establecimientos que requieren cumplimiento técnico inmediato. Incluye:
+        </p>
+        <ul class="feature-list" style="margin: 1.5rem 0;">
+          <li>Extintor multipropósito de 10 libras nuevo</li>
+          <li>Soporte metálico de colgar</li>
+          <li>Botiquín de primeros auxilios de 18 productos</li>
+          <li>8 señalizaciones reglamentarias (Extintor, Botiquín, Riesgo eléctrico, Salida, Evacuación, Baño, Cámara y Humo)</li>
+        </ul>
+        <div class="product-footer" style="margin-top: 2rem;">
+          <span class="product-price" style="font-size: 2.5rem;">$220.000 COP</span>
+          <a href="https://wa.me/573214867757?text=Hola%20Extintores%20Warriors,%20quiero%20solicitar%20el%20Kit%20para%20Negocio%20Comercial%20($220.000%20COP)" target="_blank" rel="noreferrer" class="btn btn-primary btn-lg btn-block">
+            Pedir Kit por WhatsApp →
+          </a>
+        </div>
+      </div>
     </div>
   </section>
 
